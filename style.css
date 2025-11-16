@@ -1,0 +1,36 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+#canvas {
+    display: block;
+}
+
+/* ----- BOTÓN ROMÁNTICO ----- */
+#boton-contenedor {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+#boton-mensaje {
+    background: #ff64dd;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 100, 221, 0.8);
+    transition: 0.3s;
+}
+
+#boton-mensaje:hover {
+    background: #ff85e6;
+    box-shadow: 0 0 25px rgba(255, 150, 240, 1);
+    transform: scale(1.05);
+}
